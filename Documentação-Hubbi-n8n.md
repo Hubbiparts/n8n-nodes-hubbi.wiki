@@ -14,7 +14,7 @@ Este projeto oferece um conjunto de nodes para conectar o n8n à plataforma Hubb
 ## Documentação
 
 - [Como obter sua API Key](Hubbi-n8n-node-Credentials-Documentation) (Também disponível em [Português](Documentação-das-credenciais-do-Hubbi-n8n-node))
-- [Documentação dos Nodes](Hubbi-n8n-node-Documentation) (Também disponível em [Português](Documentação-Hubbi-n8n))
+- [Documentação dos Nodes](Hubbi-n8n-node-Documentation) (Também disponível em [Português](Documentação-do-nó-n8n-da-Hubbi))
 
 ## Primeiros passos
 
